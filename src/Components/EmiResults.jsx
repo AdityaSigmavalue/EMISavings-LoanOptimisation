@@ -64,7 +64,7 @@ export default function EmiResults() {
             {/* -------------------- Stage 1 -------------------- */}
             {results.stage === 1 && (
                 <>
-                    <h5 className="fw-semibold mb-3">Your Loan Analysis</h5>
+                    <h5 className="fw-semibold mb-3">Your Potential Loan Analysis</h5>
                     
                     {/* ---------------- ⚡️ Stage 1 Card Grid ---------------- */}
                     < div className="row g-3">
